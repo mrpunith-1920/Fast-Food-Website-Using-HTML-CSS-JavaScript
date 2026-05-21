@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fast Food Website</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#fff8f0;
+      color:#333;
+    }
+
+    /* Navbar */
+
+    header{
+      background:#ff4d30;
+      padding:20px 10%;
+    }
+
+    .navbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    .nav-links{
+      display:flex;
+      list-style:none;
+    }
+
+    .nav-links li{
+      margin-left:25px;
+    }
+
+    .nav-links a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:yellow;
+    }
+
+    /* Hero Section */
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:60px 10%;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      color:#ff4d30;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:20px;
+      margin-bottom:25px;
+      line-height:1.6;
+    }
+
+    .hero-text button{
+      padding:14px 30px;
+      background:#ff4d30;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .hero-text button:hover{
+      background:#e6391c;
+      transform:scale(1.05);
+    }
+
+    .hero-image{
+      flex:1;
+      text-align:center;
+    }
+
+    .hero-image img{
+      width:450px;
+      max-width:100%;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Menu Section */
+
+    .menu{
+      padding:70px 10%;
+      text-align:center;
+    }
+
+    .menu h2{
+      font-size:45px;
+      margin-bottom:40px;
+      color:#ff4d30;
+    }
+
+    .menu-container{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:280px;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      font-size:28px;
+    }
+
+    .price{
+      color:#ff4d30;
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .card button{
+      padding:10px 20px;
+      border:none;
+      background:#ff4d30;
+      color:white;
+      border-radius:5px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .card button:hover{
+      background:#e6391c;
+    }
+
+    /* Footer */
+
+    footer{
+      background:#ff4d30;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:42px;
+      }
+
+      .hero-image{
+        margin-top:30px;
+      }
+
+      .nav-links{
+        display:none;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">BurgerHub</div>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>Tasty Fast Food</h1>
+
+      <p>
+        Enjoy delicious burgers, pizzas, fries and refreshing drinks
+        delivered fresh to your doorstep.
+      </p>
+
+      <button id="orderBtn">Order Now</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+           alt="Burger">
+    </div>
+
+  </section>
+
+  <!-- Menu Section -->
+
+  <section class="menu">
+
+    <h2>Popular Foods</h2>
+
+    <div class="menu-container">
+
+      <!-- Card 1 -->
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+             alt="Burger">
+
+        <div class="card-content">
+          <h3>Burger</h3>
+          <p class="price">$10</p>
+          <button class="buyBtn">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
+             alt="Pizza">
+
+        <div class="card-content">
+          <h3>Pizza</h3>
+          <p class="price">$15</p>
+          <button class="buyBtn">Buy Now</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f"
+             alt="Fries">
+
+        <div class="card-content">
+          <h3>French Fries</h3>
+          <p class="price">$7</p>
+          <button class="buyBtn">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+    <p>© 2026 BurgerHub | Delicious Fast Food</p>
+  </footer>
+
+  <!-- JavaScript -->
+
+  <script>
+
+    // Order Button
+
+    const orderBtn = document.getElementById("orderBtn");
+
+    orderBtn.addEventListener("click", () => {
+      alert("🍔 Your order has been placed successfully!");
+    });
+
+    // Buy Buttons
+
+    const buyButtons = document.querySelectorAll(".buyBtn");
+
+    buyButtons.forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        alert("✅ Item added to cart!");
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>
